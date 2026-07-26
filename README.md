@@ -1,6 +1,6 @@
  #Python Beginner Projects
 
-A collection of five small command-line Python projects. These programs were built to practise user input, conditionals, loops, arithmetic, and the `random` module.
+A collection of five small command-line Python projects. These programs were built to practice user input, conditionals, loops, arithmetic, and the `random` module.
 
 ## Projects
 
